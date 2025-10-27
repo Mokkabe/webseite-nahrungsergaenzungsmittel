@@ -9,7 +9,7 @@ const features = [
   { title: "Hautstoffwechsel", icon: "🔥" },
 ];
 
-export default function Home() {
+export default function Start() {
   return (
     <main className="min-h-screen bg-gray-50 mt-10">
       {/* HERO */}
@@ -22,7 +22,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 px-4">
           <h1 className="text-3xl md:text-4xl font-bold">
-            Nahrungsergänzungsmittel für Hunde
+            <span>Alles für die Hunde</span>
           </h1>
           <p className="mt-3 max-w-2xl mx-auto text-base text-white/90">
             Klar erklärt – für Gesundheit, Vitalität und Wohlbefinden.
@@ -44,7 +44,7 @@ export default function Home() {
       {/* Features-Sektion */}
       <section className="max-w-5xl mx-auto px-4 py-12">
         <h2 className="text-2xl font-bold text-center mb-20">
-          Wie möchtest du deine Fellnase unterstützen?
+          ------------Wie möchtest du deine Fellnase unterstützen?------------
         </h2>
 
         <div className="flex flex-wrap justify-center gap-8">

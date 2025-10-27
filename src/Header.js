@@ -11,7 +11,7 @@ export default function Header() {
             href="/"
             className="hover:underline hover:text-white transition"
           >
-            Home
+            Products
           </a>
           <a
             href="/about"
